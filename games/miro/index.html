@@ -623,7 +623,7 @@ async function initialize(){
     buttons.forEach(button => button.disabled = false);
     requestAnimationFrame(loop);
   } catch(error) {
-    msgEl.textContent = '?? ? ???? ???? ?????. ?????? ???????.';
+    msgEl.textContent = '동굴 벽 텍스처를 불러오지 못했습니다. 브라우저에서 새로고침하세요.';
     console.error(error);
   }
 }
